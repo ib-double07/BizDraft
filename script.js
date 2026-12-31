@@ -207,16 +207,16 @@
       return;
     }
 
-    // Build the mailto link (replace YOUR_EMAIL with your address)
+    // Build the mailto link (replace jattoibrahim2@gmail.com with your address)
     const subject = encodeURIComponent("Portfolio Contact from " + name);
     const body = encodeURIComponent(
       "Name: " + name + "\nEmail: " + email + "\n\n" + message
     );
 
     window.location.href =
-      "mailto:YOUR_EMAIL?subject=" + subject + "&body=" + body;
+      "mailto:jattoibrahim2@gmail.com?subject=" + subject + "&body=" + body;
 
-    note.textContent = "Opening your email app… You can also reach me directly at YOUR_EMAIL.";
+    note.textContent = "Opening your email app… You can also reach me directly at jattoibrahim2@gmail.com.";
     note.className = "form-note success";
     form.reset();
   });
